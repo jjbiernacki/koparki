@@ -560,6 +560,8 @@ button { font: inherit; color: inherit; }
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<!-- anonymous visit statistics (GoatCounter, no cookies); stat() below does nothing when the counter is blocked -->
+<script data-goatcounter="https://koparki.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" crossorigin="anonymous" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+"></script>
 <script>
 const D = /*DANE*/;
 const FOTO = /*ZDJECIA*/;
@@ -634,6 +636,7 @@ const T = {
         <li>Głębokości oznaczone gwiazdką zależą od poziomu wody.</li>
         <li>Przy części atrakcji są zdjęcia spod wody. Wybranie miniatury powiększa zdjęcie; kolejne zdjęcia przełącza się strzałkami.</li>
         <li>Kompas w prawym górnym rogu wskazuje północ magnetyczną. Po jego wybraniu wyświetlają się kursy na brzeg.</li>
+        <li>Strona zbiera anonimowe statystyki odwiedzin (GoatCounter): bez plików cookie i bez danych pozwalających rozpoznać osobę.</li>
       </ul>
       <p class="lic">© 2026 Jerzy Biernacki (@deeperbluediving). Mapa, plan do druku i plany tras są udostępnione na licencji <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noopener license">CC BY-SA 4.0</a>: można je kopiować, drukować i przerabiać, także komercyjnie, z podaniem autora i linku do strony oraz na tej samej licencji. Zdjęcia spod wody nie są objęte tą licencją.</p>`,
     contact: `
@@ -706,6 +709,7 @@ const T = {
         <li>Depths marked with an asterisk depend on the water level.</li>
         <li>Some sites have underwater photos. Selecting a thumbnail enlarges the photo; the arrows switch between photos.</li>
         <li>The compass in the top right corner shows magnetic north. Selecting it displays courses to shore.</li>
+        <li>The site collects anonymous visit statistics (GoatCounter), without cookies and without data that could identify a person.</li>
       </ul>
       <p class="lic">© 2026 Jerzy Biernacki (@deeperbluediving). The map, the printable plan and route plans are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a>: they may be copied, printed and adapted, also commercially, with credit to the author, a link to this site and under the same licence. Underwater photos are not covered by this licence.</p>`,
     contact: `
@@ -728,6 +732,17 @@ function langUrl(l) {
 }
 const t = () => T[lang];
 function n(v) { return Number(v).toLocaleString(lang === 'pl' ? 'pl-PL' : 'en-GB', { maximumFractionDigits: 1 }); }
+// usage events for the statistics: the path is what the dashboard lists (Polish names, one per action)
+function stat(path, title) {
+  try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path, title: title || path, event: true }); } catch (e) {}
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[href]'); if (!a || a.hasAttribute('download')) return;   // downloads count themselves
+  const h = a.getAttribute('href');
+  if (h === IG) stat('kontakt: Instagram');
+  else if (h === FB) stat('kontakt: Facebook');
+  else if (/^[\w-]+\.(jpg|pdf)$/.test(h)) stat('plan do druku: ' + h);
+}, true);
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 
 // ------------------------------------------------------------ data
@@ -1062,6 +1077,7 @@ function lbShow() {
 function lbOpen(id, i, from) {
   lb.id = id; lb.i = i; lb.from = from || null;
   lbShow(); $('lb').hidden = false; $('lbX').focus();
+  stat('zdjęcia: ' + P[id].pl);
 }
 function lbClose() {
   if ($('lb').hidden) return;
@@ -1129,8 +1145,8 @@ function setLang(l) {
   chrome(); render(); if (sel && mode === 'view') drawSel();
   requestAnimationFrame(() => setSheet(sheet));
 }
-$('lPL').onclick = () => setLang('pl');
-$('lEN').onclick = () => setLang('en');
+$('lPL').onclick = () => { setLang('pl'); stat('język: PL'); };
+$('lEN').onclick = () => { setLang('en'); stat('język: EN'); };
 function go(v) { const was = sheet; view = v; render(); closeMenu(); openSheet(); if (v === 'plan' && was === 'peek') setTimeout(revealView, 280); }
 $('tList').onclick = () => go(mainView());
 $('tInfo').onclick = () => go('info');
@@ -1267,6 +1283,7 @@ function select(id, opt) {
   if (mode === 'plan') setMode('view');
   sel = id; view = 'detail';
   render(); drawSel();
+  stat('atrakcja: ' + P[id].pl, P[id].nr + ' ' + P[id].pl);
   try { history.replaceState(null, '', '#p' + P[id].nr); } catch (e) {}
   openSheet();
   const p = P[id], ll = LL(p.x, p.y), pad = panelPad();
@@ -1397,6 +1414,7 @@ async function savePdf() {
   try {
     const a = document.createElement('a'); a.href = f.src; a.download = f.name; document.body.appendChild(a); a.click(); a.remove();
     st.textContent = '';
+    stat('plan do druku: PDF ' + lang.toUpperCase());
   } catch (e) { fallback(); }
   btn.removeAttribute('aria-busy'); busy = false;
 }
@@ -1603,6 +1621,7 @@ function renderPlan(b, L_) {
   $('pPdf').onclick = routePdf;
   $('pLink').onclick = () => {
     const url = location.origin + location.pathname + '#trasa=' + route.map(id => P[id].nr).join('.');
+    stat('planer: link do trasy');
     const ok = () => { const c = $('pLink'); if (c) c.textContent = t().linkOk; };
     try { navigator.clipboard.writeText(url).then(ok, () => toast(url)); } catch (e) { toast(url); }
   };
@@ -1640,6 +1659,7 @@ async function routePdf() {
     doc.setProperties({ title: `Koparki · ${L_.pdfTitle}` });
     doc.addImage(cnv.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 297, 210);
     doc.save(`${L_.pdfFile}_${route.map(id => P[id].nr).join('-')}.pdf`);
+    stat('planer: PDF trasy', 'planer: PDF trasy (' + route.length + ' pkt)');
   } catch (e) { toast(L_.pdfRouteErr); }
   const b = $('pPdf'); if (b) { b.disabled = route.length < 2; b.textContent = t().pdfRoute; }
   $('pdfBtn').removeAttribute('aria-busy'); routeBusy = false;
@@ -1868,12 +1888,12 @@ function setMode(m) {
   else setHash();
 }
 $('mView').onclick = () => setMode('view');
-$('mPlan').onclick = () => setMode('plan');
+$('mPlan').onclick = () => { if (mode !== 'plan') stat('planer: włączony'); setMode('plan'); };
 try { const v = JSON.parse(localStorage.getItem('koparki-trasa') || '[]'); if (Array.isArray(v)) parseRoute(v); } catch (e) {}
 function fromHash() {
   const m = location.hash.match(/^#trasa(?:=([\w.]*))?$/);
   if (!m) return false;
-  if (m[1]) { parseRoute(m[1].split('.').map(nr => byNr[nr] && byNr[nr].id).filter(Boolean)); savePlan(); }
+  if (m[1]) { parseRoute(m[1].split('.').map(nr => byNr[nr] && byNr[nr].id).filter(Boolean)); savePlan(); stat('planer: trasa z linku'); }
   setMode('plan'); drawPlan(); planHint();
   if (view === 'plan') render();
   return true;
