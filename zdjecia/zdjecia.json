@@ -4,11 +4,17 @@
    "plik": "zdjecia/16_1.jpg",
    "mini": "zdjecia/16_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/16_2.jpg",
    "mini": "zdjecia/16_2_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/16_3.jpg",
+   "mini": "zdjecia/16_3_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -18,11 +24,17 @@
    "plik": "zdjecia/17_1.jpg",
    "mini": "zdjecia/17_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/17_2.jpg",
    "mini": "zdjecia/17_2_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/17_3.jpg",
+   "mini": "zdjecia/17_3_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -32,11 +44,17 @@
    "plik": "zdjecia/14_1.jpg",
    "mini": "zdjecia/14_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/14_2.jpg",
    "mini": "zdjecia/14_2_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/14_3.jpg",
+   "mini": "zdjecia/14_3_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -46,47 +64,89 @@
    "plik": "zdjecia/13_1.jpg",
    "mini": "zdjecia/13_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/13_2.jpg",
    "mini": "zdjecia/13_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/13_3.jpg",
    "mini": "zdjecia/13_3_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/13_4.jpg",
    "mini": "zdjecia/13_4_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/13_5.jpg",
    "mini": "zdjecia/13_5_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/13_6.jpg",
    "mini": "zdjecia/13_6_m.jpg",
-   "w": 1600,
-   "h": 1200
+   "w": 1067,
+   "h": 1600
   },
   {
    "plik": "zdjecia/13_7.jpg",
    "mini": "zdjecia/13_7_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/13_8.jpg",
    "mini": "zdjecia/13_8_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/13_9.jpg",
+   "mini": "zdjecia/13_9_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/13_10.jpg",
+   "mini": "zdjecia/13_10_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/13_11.jpg",
+   "mini": "zdjecia/13_11_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/13_12.jpg",
+   "mini": "zdjecia/13_12_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/13_13.jpg",
+   "mini": "zdjecia/13_13_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/13_14.jpg",
+   "mini": "zdjecia/13_14_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/13_15.jpg",
+   "mini": "zdjecia/13_15_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -146,13 +206,13 @@
    "plik": "zdjecia/prz_1.jpg",
    "mini": "zdjecia/prz_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/prz_2.jpg",
    "mini": "zdjecia/prz_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/prz_3.jpg",
@@ -165,12 +225,36 @@
    "mini": "zdjecia/prz_4_m.jpg",
    "w": 1600,
    "h": 1200
+  },
+  {
+   "plik": "zdjecia/prz_5.jpg",
+   "mini": "zdjecia/prz_5_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/prz_6.jpg",
+   "mini": "zdjecia/prz_6_m.jpg",
+   "w": 1600,
+   "h": 1200
   }
  ],
  "mag": [
   {
    "plik": "zdjecia/mag_1.jpg",
    "mini": "zdjecia/mag_1_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/mag_2.jpg",
+   "mini": "zdjecia/mag_2_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/mag_3.jpg",
+   "mini": "zdjecia/mag_3_m.jpg",
    "w": 1200,
    "h": 1600
   }
@@ -180,17 +264,41 @@
    "plik": "zdjecia/12_1.jpg",
    "mini": "zdjecia/12_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/12_2.jpg",
    "mini": "zdjecia/12_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/12_3.jpg",
    "mini": "zdjecia/12_3_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/12_4.jpg",
+   "mini": "zdjecia/12_4_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/12_5.jpg",
+   "mini": "zdjecia/12_5_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/12_6.jpg",
+   "mini": "zdjecia/12_6_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/12_7.jpg",
+   "mini": "zdjecia/12_7_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -200,23 +308,47 @@
    "plik": "zdjecia/11_1.jpg",
    "mini": "zdjecia/11_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/11_2.jpg",
    "mini": "zdjecia/11_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/11_3.jpg",
    "mini": "zdjecia/11_3_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/11_4.jpg",
    "mini": "zdjecia/11_4_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/11_5.jpg",
+   "mini": "zdjecia/11_5_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/11_6.jpg",
+   "mini": "zdjecia/11_6_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/11_7.jpg",
+   "mini": "zdjecia/11_7_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/11_8.jpg",
+   "mini": "zdjecia/11_8_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -226,29 +358,53 @@
    "plik": "zdjecia/9_1.jpg",
    "mini": "zdjecia/9_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/9_2.jpg",
    "mini": "zdjecia/9_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/9_3.jpg",
    "mini": "zdjecia/9_3_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/9_4.jpg",
    "mini": "zdjecia/9_4_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/9_5.jpg",
    "mini": "zdjecia/9_5_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/9_6.jpg",
+   "mini": "zdjecia/9_6_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/9_7.jpg",
+   "mini": "zdjecia/9_7_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/9_8.jpg",
+   "mini": "zdjecia/9_8_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/9_9.jpg",
+   "mini": "zdjecia/9_9_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -257,38 +413,38 @@
   {
    "plik": "zdjecia/lina_1.jpg",
    "mini": "zdjecia/lina_1_m.jpg",
-   "w": 1200,
-   "h": 1600
+   "w": 1600,
+   "h": 1067
   },
   {
    "plik": "zdjecia/lina_2.jpg",
    "mini": "zdjecia/lina_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/lina_3.jpg",
    "mini": "zdjecia/lina_3_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/lina_4.jpg",
    "mini": "zdjecia/lina_4_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/lina_5.jpg",
    "mini": "zdjecia/lina_5_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/lina_6.jpg",
    "mini": "zdjecia/lina_6_m.jpg",
-   "w": 1600,
-   "h": 1200
+   "w": 1200,
+   "h": 1600
   },
   {
    "plik": "zdjecia/lina_7.jpg",
@@ -301,6 +457,36 @@
    "mini": "zdjecia/lina_8_m.jpg",
    "w": 1600,
    "h": 1200
+  },
+  {
+   "plik": "zdjecia/lina_9.jpg",
+   "mini": "zdjecia/lina_9_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/lina_10.jpg",
+   "mini": "zdjecia/lina_10_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/lina_11.jpg",
+   "mini": "zdjecia/lina_11_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/lina_12.jpg",
+   "mini": "zdjecia/lina_12_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/lina_13.jpg",
+   "mini": "zdjecia/lina_13_m.jpg",
+   "w": 1600,
+   "h": 1200
   }
  ],
  "dz": [
@@ -308,17 +494,29 @@
    "plik": "zdjecia/dz_1.jpg",
    "mini": "zdjecia/dz_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/dz_2.jpg",
    "mini": "zdjecia/dz_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/dz_3.jpg",
    "mini": "zdjecia/dz_3_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/dz_4.jpg",
+   "mini": "zdjecia/dz_4_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/dz_5.jpg",
+   "mini": "zdjecia/dz_5_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -348,7 +546,7 @@
    "plik": "zdjecia/6_1.jpg",
    "mini": "zdjecia/6_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/6_2.jpg",
@@ -365,6 +563,12 @@
   {
    "plik": "zdjecia/6_4.jpg",
    "mini": "zdjecia/6_4_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/6_5.jpg",
+   "mini": "zdjecia/6_5_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -413,6 +617,12 @@
   {
    "plik": "zdjecia/rower_1.jpg",
    "mini": "zdjecia/rower_1_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/rower_2.jpg",
+   "mini": "zdjecia/rower_2_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -470,19 +680,19 @@
    "plik": "zdjecia/pian_1.jpg",
    "mini": "zdjecia/pian_1_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/pian_2.jpg",
    "mini": "zdjecia/pian_2_m.jpg",
    "w": 1600,
-   "h": 1200
+   "h": 1067
   },
   {
    "plik": "zdjecia/pian_3.jpg",
    "mini": "zdjecia/pian_3_m.jpg",
-   "w": 1200,
-   "h": 1600
+   "w": 1600,
+   "h": 1200
   },
   {
    "plik": "zdjecia/pian_4.jpg",
@@ -493,6 +703,18 @@
   {
    "plik": "zdjecia/pian_5.jpg",
    "mini": "zdjecia/pian_5_m.jpg",
+   "w": 1200,
+   "h": 1600
+  },
+  {
+   "plik": "zdjecia/pian_6.jpg",
+   "mini": "zdjecia/pian_6_m.jpg",
+   "w": 1600,
+   "h": 1200
+  },
+  {
+   "plik": "zdjecia/pian_7.jpg",
+   "mini": "zdjecia/pian_7_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -503,6 +725,66 @@
    "mini": "zdjecia/bunp_1_m.jpg",
    "w": 1600,
    "h": 1200
+  }
+ ],
+ "2": [
+  {
+   "plik": "zdjecia/2_1.jpg",
+   "mini": "zdjecia/2_1_m.jpg",
+   "w": 1600,
+   "h": 1067
+  }
+ ],
+ "3": [
+  {
+   "plik": "zdjecia/3_1.jpg",
+   "mini": "zdjecia/3_1_m.jpg",
+   "w": 1600,
+   "h": 1067
+  }
+ ],
+ "deco": [
+  {
+   "plik": "zdjecia/deco_1.jpg",
+   "mini": "zdjecia/deco_1_m.jpg",
+   "w": 1067,
+   "h": 1600
+  }
+ ],
+ "lina5": [
+  {
+   "plik": "zdjecia/lina5_1.jpg",
+   "mini": "zdjecia/lina5_1_m.jpg",
+   "w": 1067,
+   "h": 1600
+  }
+ ],
+ "15": [
+  {
+   "plik": "zdjecia/15_1.jpg",
+   "mini": "zdjecia/15_1_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/15_2.jpg",
+   "mini": "zdjecia/15_2_m.jpg",
+   "w": 1600,
+   "h": 1067
+  }
+ ],
+ "18": [
+  {
+   "plik": "zdjecia/18_1.jpg",
+   "mini": "zdjecia/18_1_m.jpg",
+   "w": 1600,
+   "h": 1067
+  },
+  {
+   "plik": "zdjecia/18_2.jpg",
+   "mini": "zdjecia/18_2_m.jpg",
+   "w": 1600,
+   "h": 1067
   }
  ]
 }
