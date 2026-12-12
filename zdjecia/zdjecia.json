@@ -87,20 +87,20 @@
   {
    "plik": "zdjecia/13_5.jpg",
    "mini": "zdjecia/13_5_m.jpg",
-   "w": 1600,
-   "h": 1067
+   "w": 1067,
+   "h": 1600
   },
   {
    "plik": "zdjecia/13_6.jpg",
    "mini": "zdjecia/13_6_m.jpg",
-   "w": 1067,
-   "h": 1600
+   "w": 1600,
+   "h": 1067
   },
   {
    "plik": "zdjecia/13_7.jpg",
    "mini": "zdjecia/13_7_m.jpg",
    "w": 1600,
-   "h": 1067
+   "h": 1200
   },
   {
    "plik": "zdjecia/13_8.jpg",
@@ -141,12 +141,6 @@
   {
    "plik": "zdjecia/13_14.jpg",
    "mini": "zdjecia/13_14_m.jpg",
-   "w": 1600,
-   "h": 1200
-  },
-  {
-   "plik": "zdjecia/13_15.jpg",
-   "mini": "zdjecia/13_15_m.jpg",
    "w": 1600,
    "h": 1200
   }
@@ -399,12 +393,6 @@
   {
    "plik": "zdjecia/9_8.jpg",
    "mini": "zdjecia/9_8_m.jpg",
-   "w": 1600,
-   "h": 1200
-  },
-  {
-   "plik": "zdjecia/9_9.jpg",
-   "mini": "zdjecia/9_9_m.jpg",
    "w": 1600,
    "h": 1200
   }
