@@ -123,6 +123,10 @@ button { font: inherit; color: inherit; }
 .plan-fig figcaption { font-size: 13px; color: var(--muted); }
 .plan-fig figcaption a { color: var(--link); font-weight: 600; }
 .lic { font-size: 13px; color: var(--muted); }
+/* 12.12: krotki opis zbiornika pod planem - tresc dla wyszukiwarek, wpisana tez wprost w HTML */
+.intro { margin: 18px 8px 10px; padding-top: 14px; border-top: 1px solid var(--line); display: grid; gap: 8px; font-size: 14px; line-height: 1.45; color: var(--muted); }
+.intro h2 { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: 19px; line-height: 1.1; color: var(--ink); }
+.intro p { margin: 0; }
 .lic a { color: var(--link); }
 .badge {
   display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
@@ -481,7 +485,7 @@ button { font: inherit; color: inherit; }
       <div class="brand">
         <div>
           <h1>Koparki</h1>
-          <p id="sub"></p>
+          <p id="sub">Mapa nurkowa zalanego wyrobiska</p>
         </div>
         <div class="lang" role="group" aria-label="Język / Language">
           <button id="lPL" aria-pressed="true">PL</button>
@@ -583,6 +587,7 @@ const T = {
     tList: 'Atrakcje', tInfo: 'O mapie', tContact: 'Kontakt',
     listCap: 'Wybierz punkt na liście lub na mapie, aby wyświetlić trasy i azymuty.',
     back: 'Wszystkie atrakcje',
+    intro: `<h2>Mapa nurkowa zbiornika Koparki</h2><p>Koparki to zalane wyrobisko z bazą nurkową w Jaworznie-Szczakowej, przy zbiorniku Gródek. Mapa przedstawia atrakcje pod wodą wraz z głębokościami, między innymi wrak Wilhelm, ciężarówkę Star, samochód Ford Fairlane 500, Głęboką i Płytką koparkę, Transformator, Przepompownię i Most pontonowy, a także wejście do wody i pomosty.</p><p>Po wybraniu punktu mapa pokazuje trasy do sąsiednich atrakcji z azymutami magnetycznymi i odległościami. Tryb „Planuj trasę” pozwala ułożyć własną trasę nurkowania i zapisać ją jako PDF A4 lub przekazać linkiem. Plan zbiornika do druku jest dostępny jako PDF A4 i obraz JPG.</p>`,
     planAlt: 'Mapa nurkowa zbiornika Koparki – plan z atrakcjami, głębokościami, trasami i azymutami', planCap: 'Mapa nurkowa zbiornika Koparki', planJpg: 'obraz JPG',
     pdfLicense: '© 2026 Jerzy Biernacki (@deeperbluediving) · Mapa udostępniona na licencji CC BY-SA 4.0 · jjbiernacki.github.io/koparki',
     photoAlt: (n, i) => `${n} – zdjęcie spod wody ${i}, zbiornik Koparki`,
@@ -655,6 +660,7 @@ const T = {
     tList: 'Sites', tInfo: 'About', tContact: 'Contact',
     listCap: 'Select a site in the list or on the map to show its routes and bearings.',
     back: 'All sites',
+    intro: `<h2>Koparki dive map</h2><p>Koparki is a flooded quarry with a dive centre in Jaworzno-Szczakowa, next to the Gródek reservoir, in southern Poland. The map shows the underwater sites with their depths, including the Wilhelm wreck, the Star truck, a Ford Fairlane 500 car, the deep and shallow excavators, the transformer, the pumping station and the pontoon bridge, as well as the water entry and the jetties.</p><p>Selecting a point shows the routes to nearby sites with magnetic bearings and distances. The “Plan a dive” mode lets you build your own dive route and save it as an A4 PDF or share it as a link. The printable plan of the quarry is available as an A4 PDF and a JPG image.</p>`,
     planAlt: 'Koparki dive map – plan of the quarry with dive sites, depths, routes and bearings', planCap: 'Koparki dive map', planJpg: 'JPG image',
     pdfLicense: '© 2026 Jerzy Biernacki (@deeperbluediving) · Map licensed under CC BY-SA 4.0 · jjbiernacki.github.io/koparki',
     photoAlt: (n, i) => `${n} – underwater photo ${i}, Koparki quarry`,
@@ -1008,7 +1014,7 @@ function render() {
         const sub = p.nr === '7b';
         return `<li class="${sub ? 'sub' : ''}"><button data-id="${esc(p.id)}"><span class="badge${sub || p.maly ? ' small' : ''}">${esc(p.nr)}</span>` +
           `${icoImg(p, 32)}<span><span class="t">${esc(name(p))}${depTag(p)}</span>${descRest(p) ? `<span class="s">${esc(descRest(p))}</span>` : ''}</span></button></li>`;
-      }).join('') + `</ul>${planFig(L_)}</div>`;
+      }).join('') + `</ul>${planFig(L_)}<section class="intro">${L_.intro}</section></div>`;
     b.querySelectorAll('.list button').forEach(x => x.onclick = () => select(x.dataset.id, { move: 'fit' }));
   } else if (view === 'detail' && sel) {
     const p = P[sel], R = routesOf(sel);

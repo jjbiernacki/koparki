@@ -2,7 +2,7 @@
 Wynik: index.html - pelny dokument HTML z naglowkiem (title, description, og:*, dane strukturalne),
 gotowy do hostowania, oraz sitemap.xml (strona, zdjecia, obraz planu, PDF-y planu).
 
-Lista atrakcji jest od razu wpisana w HTML (po polsku), zeby wyszukiwarki widzialy tresc bez
+Lista atrakcji i krotki opis zbiornika (stala intro w szablonie) sa od razu wpisane w HTML (po polsku), zeby wyszukiwarki widzialy tresc bez
 uruchamiania skryptow; skrypt strony zastepuje ja ta sama lista po zaladowaniu.
 Obraz planu (koparki-mapa-nurkowa*.jpg) musi pochodzic z aktualnych PDF-ow - sprawdzane
 po sha256 z plan_obraz.json; inaczej budowanie jest przerywane."""
@@ -58,7 +58,8 @@ pl = PO['PL']
 plan_fig = ('<figure class="plan-fig"><a href="%s"><img src="%s" alt="Mapa nurkowa zbiornika Koparki – plan z atrakcjami, głębokościami, trasami i azymutami" width="%d" height="%d" loading="lazy"></a>'
             '<figcaption>Mapa nurkowa zbiornika Koparki: <a href="%s">obraz JPG</a> · <a href="%s">PDF A4</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noopener license">CC BY-SA 4.0</a></figcaption></figure>'
             % (pl['obraz'], pl['podglad'], pl['w_podglad'], pl['h_podglad'], pl['obraz'], pl['pdf']))
-lista = '<div class="view"><p class="list-cap">%s</p><ul class="list">%s</ul>%s</div>' % (cap, ''.join(pozycje), plan_fig)
+intro = re.search(r"intro: `([^`]*)`", s).group(1)   # pierwszy = polski; ten sam tekst rysuje skrypt pod planem
+lista = '<div class="view"><p class="list-cap">%s</p><ul class="list">%s</ul>%s<section class="intro">%s</section></div>' % (cap, ''.join(pozycje), plan_fig, intro)
 assert s.count('<div class="body" id="body"></div>') == 1
 s = s.replace('<div class="body" id="body"></div>', '<div class="body" id="body">%s</div>' % lista)
 

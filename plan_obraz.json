@@ -1,7 +1,7 @@
 {
  "PL": {
   "pdf": "plan_PL.pdf",
-  "sha256": "bf237649730fec56f15ff3f111c63c079bde75279bc2a26e3605b8527da0577f",
+  "sha256": "ce39d52aa0291f380bacd962ffb922397342b821ee3dc33bbae706a0a0e76beb",
   "obraz": "koparki-mapa-nurkowa.jpg",
   "podglad": "koparki-mapa-nurkowa-podglad.jpg",
   "w": 3000,
@@ -11,7 +11,7 @@
  },
  "EN": {
   "pdf": "plan_EN.pdf",
-  "sha256": "154b0a87f7be762b588b68414372c8cfb7a0600a21633499d1ea5c87f5aadec8",
+  "sha256": "bf01675d47fa52b01b4c4f7da9597f2520b856d960d73dcf18c528be941f1dd7",
   "obraz": "koparki-dive-map.jpg",
   "podglad": "koparki-dive-map-podglad.jpg",
   "w": 3000,

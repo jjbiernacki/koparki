@@ -496,5 +496,13 @@
    "w": 1600,
    "h": 1200
   }
+ ],
+ "bunp": [
+  {
+   "plik": "zdjecia/bunp_1.jpg",
+   "mini": "zdjecia/bunp_1_m.jpg",
+   "w": 1600,
+   "h": 1200
+  }
  ]
 }
