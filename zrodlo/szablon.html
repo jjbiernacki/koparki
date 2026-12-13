@@ -271,6 +271,9 @@ button { font: inherit; color: inherit; }
 .z-xlo .pin { transform: scale(.6); }
 .z-xlo .pin.small { display: none; }
 .z-xlo .leaflet-marker-icon.on .pin.small { display: grid; }
+/* 13.12: whole lake far away: drawings of the objects hidden together with the small points,
+   at this size they are only white blots without their numbers */
+.z-xlo path.obrys { display: none; }
 /* route labels: always centred ON their own line (see layoutLabels) */
 .lbl {
   position: absolute; left: 0; top: 0; transform: translate(-50%, -50%);
@@ -804,9 +807,9 @@ const viewG = L.layerGroup().addTo(map);
 const drawG = L.layerGroup().addTo(map);
 const LLs = l => l.map(([x, y]) => LL(x, y));
 D.obrysy.forEach(o => {
-  if (o.px) L.polygon(LLs(o.px), { color: '#fff', weight: 2.5, opacity: .95, fillColor: '#fff', fillOpacity: .18, dashArray: '6 4', interactive: false }).addTo(drawG);
-  (o.czesci || []).forEach(c => L.polygon(LLs(c), { color: '#fff', weight: 1.5, opacity: .9, fillColor: '#fff', fillOpacity: .22, interactive: false }).addTo(drawG));
-  (o.linie || []).forEach(l => L.polyline(LLs(l), o.rura ? { color: '#373c42', weight: 2, opacity: .8, interactive: false } : { color: '#fff', weight: 1.5, opacity: .9, interactive: false }).addTo(drawG));
+  if (o.px) L.polygon(LLs(o.px), { color: '#fff', weight: 2.5, opacity: .95, fillColor: '#fff', fillOpacity: .18, dashArray: '6 4', interactive: false, className: 'obrys' }).addTo(drawG);
+  (o.czesci || []).forEach(c => L.polygon(LLs(c), { color: '#fff', weight: 1.5, opacity: .9, fillColor: '#fff', fillOpacity: .22, interactive: false, className: 'obrys' }).addTo(drawG));
+  (o.linie || []).forEach(l => L.polyline(LLs(l), o.rura ? { color: '#373c42', weight: 2, opacity: .8, interactive: false, className: 'obrys' } : { color: '#fff', weight: 1.5, opacity: .9, interactive: false, className: 'obrys' }).addTo(drawG));
 });
 
 // routes
