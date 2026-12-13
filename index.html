@@ -290,6 +290,9 @@ button { font: inherit; color: inherit; }
 .pin.small { font-size: 12px; border-width: 2px; }
 .leaflet-marker-icon.on .pin { transform: scale(1.35); box-shadow: 0 0 0 5px rgba(255,255,255,.55), 0 2px 8px rgba(0,0,0,.6); }
 .leaflet-marker-icon.dim .pin { opacity: .55; }
+/* 13.12: tiles overlap by 1 px (TileLayerBez); Leaflet's own seam fix (plus-lighter) would add
+   the overlapping pixels into a bright line, and on iPhones it left a dark gap anyway */
+#map img.leaflet-tile { mix-blend-mode: normal; }
 .z-lo .pin { transform: scale(.72); }
 .z-lo .leaflet-marker-icon.on .pin { transform: scale(1.1); }
 /* whole lake on a phone: smaller pins, helper points (7b, training platforms) hidden unless selected */
@@ -812,7 +815,18 @@ const map = L.map('map', {
 });
 const LL = (x, y) => map.unproject([x, y], ZN);
 const imgB = L.latLngBounds(LL(0, D.wys), LL(D.szer, 0));
-L.tileLayer('kafle/{z}/{x}_{y}.jpg', {
+// 13.12: at fractional zoom (and in Safari on a phone above all) the scaled tiles left a hairline
+// gap between them and the dark background showed through as a thin line across the map;
+// each tile is drawn 1 px larger, so neighbours overlap by a pixel (stretch 1/512, invisible)
+const TileLayerBez = L.TileLayer.extend({
+  _initTile(tile) {
+    L.TileLayer.prototype._initTile.call(this, tile);
+    const s = this.getTileSize();
+    tile.style.width = (s.x + 1) + 'px';
+    tile.style.height = (s.y + 1) + 'px';
+  }
+});
+new TileLayerBez('kafle/{z}/{x}_{y}.jpg', {
   tileSize: D.kafel, minNativeZoom: 0, maxNativeZoom: ZN, minZoom: -3, maxZoom: ZN + 2,
   bounds: imgB, noWrap: true, keepBuffer: 3, updateWhenIdle: false
 }).addTo(map);
